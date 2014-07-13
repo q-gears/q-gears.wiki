@@ -29,12 +29,20 @@ If you encounter any problems running then check the q-gears.log file.
 
 # **Engine feature state/todo list/hacking**:
 
-## World map module
- * Not yet implemented at all (paulsapps is currently looking to this)
-
-## Field module
+## Kernel
  * ?
 
-## Battel module
+## Field
  * ?
 
+## Menu
+ * ?
+
+## World map
+ * Not yet implemented (?)
+
+## Battle 
+ * ?
+
+## mini game
+ * Not yet implemented (?)
