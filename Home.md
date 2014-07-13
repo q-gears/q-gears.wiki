@@ -10,6 +10,9 @@ Welcome to the q-gears wiki!
 * Ogre 1.8.1
 * cmake
 
+**Supported compilers/tool chains**
+* Tested with g++ 4.8.2 on Debian
+
 Note: CMake build errors should yield enough information about missing requirements.
 
 
@@ -21,5 +24,4 @@ Note: CMake build errors should yield enough information about missing requireme
 * Use Alt+F4 to quit, or click the X if in windowed mode
 
 If you encounter any problems running then check the q-gears.log file.
-
 
