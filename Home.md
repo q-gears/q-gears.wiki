@@ -12,3 +12,14 @@ Welcome to the q-gears wiki!
 
 Note: CMake build errors should yield enough information about missing requirements.
 
+
+**What to do once built:**
+* Ensure you have the "QGearsmain" binary in the output "directory" you may need to copy this here.
+* Ensure you have the orge render system dlls/so files here too. I had to copy them from  /usr/lib/x86_64-linux-gnu/OGRE-1.8.0/
+* Run the QGearsmain binary, the first time it will ask for full screen, resolution and so on. To change this in the future simply delete or edit the q-gears.cfg file.
+* Use F8 to access the main menu
+* Use Alt+F4 to quit, or click the X if in windowed mode
+
+If you encounter any problems running then check the q-gears.log file.
+
+
