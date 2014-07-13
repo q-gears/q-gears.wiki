@@ -33,7 +33,12 @@ If you encounter any problems running then check the q-gears.log file.
  * ?
 
 ## Field
- * ?
+### Scripting system
+ * Partly implemented (?)
+### Walkmesh loading/collision
+ * Done
+### Field background image loading/animations
+ * Done
 
 ## Menu
  * ?
