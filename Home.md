@@ -1,5 +1,7 @@
 Welcome to the q-gears wiki!
 
+This is very much WIP with much information missing, please update if you have anything to add.
+
 **Supported platforms:**
 
 * Ubuntu 32/64bit.
@@ -24,4 +26,15 @@ Note: CMake build errors should yield enough information about missing requireme
 * Use Alt+F4 to quit, or click the X if in windowed mode
 
 If you encounter any problems running then check the q-gears.log file.
+
+# **Engine feature state/todo list/hacking**:
+
+## World map module
+ * Not yet implemented at all (paulsapps is currently looking to this)
+
+## Field module
+ * ?
+
+## Battel module
+ * ?
 
