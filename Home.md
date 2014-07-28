@@ -34,7 +34,7 @@ If you encounter any problems running then check the q-gears.log file.
 
 ## Field
 ### Scripting system
- * Partly implemented (?)
+ * Almost able to read game native formats, script converting needs some work and all functions implementing
 
 ### Walkmesh loading/collision
  * Done
@@ -46,7 +46,12 @@ If you encounter any problems running then check the q-gears.log file.
  * ?
 
 ## World map
- * Not yet implemented (?)
+ * PC and PSX mesh can be loaded
+ * Texture loading currently being implemented
+ * Field models are TODO - might be the same as field model parser (?)
+ * Encounter info is TODO and not reversed (?)
+ * Skybox textures are unknown/not reversed?
+ * Scripts are also unknow/TODO
 
 ## Battle 
  * ?
