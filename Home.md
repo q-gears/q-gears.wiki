@@ -6,6 +6,7 @@ This is very much WIP with much information missing, please update if you have a
 
 * Ubuntu 32/64bit.
 * Windows Vista/7/8 32/64bit.
+* Windows XP (Note: This requires changing the platform tools set from "Visual Studio 2013 (v120)" to "Visual Studio 2013 - Windows XP (v120_xp) for all dependencies and building them with this tool set. Additionally Visual Studio 2013/Express itself can't be installed on Windows XP, even though the build binaries will run on XP.
 
 **Requirements:**
 
