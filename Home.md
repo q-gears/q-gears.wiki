@@ -18,3 +18,32 @@ Note that it is probably possible to use MingGW to build for Windows too - this 
 * Use Alt+F4 to quit, or click the X if in windowed mode
 
 If you encounter any problems running then check the q-gears.log file.
+
+**Current work/TODO's**
+
+**World map**
+* World map animated textures need to be reversed.
+* World map scripts need to be fully reversed, see: http://wiki.qhimm.com/view/FF7/WorldMap_Module/Script
+* FF7 WM script to QGears LUA decompiler (Paul)
+
+**Field**
+* FF7 field script to QGears LUA decompiler (Paul)
+* Manual conversion of FF7 bombing mission scripts to QGears LUA (Tom)
+* Text boxes for dialog (Akari) - actually part of menu (??)
+
+**Battle**
+* TODO
+
+**Menu**
+* TODO
+
+**Coding style**
+* Use override when overriding a virtual method
+* Do not mark methods virtual unless it is intended that the derived type will override
+* If you have virtual methods ensure the destructor is virtual too
+* When defining "empty" constructors/dtors/etc use the C++11 = default syntax
+* To prevent assignment or copy construction use the C++11 = deleted syntax
+* Do not use multiple inheritance (exception: implementing multiple interfaces)
+* Do not use raw new/delete unless necessary (some ORGE API's enforce this) Instead use std::unique_ptr or std::shared_ptr, shared_ptr should be a last resort, always prefer unique_ptr
+* Never add using namespace to any .h/header file
+* Add unit tests where it makes sense, prefer tests that do not require loading external files etc
