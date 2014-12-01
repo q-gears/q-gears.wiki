@@ -44,6 +44,9 @@ If you encounter any problems running then check the q-gears.log file.
 * When defining "empty" constructors/dtors/etc use the C++11 = default syntax
 * To prevent assignment or copy construction use the C++11 = deleted syntax
 * Do not use multiple inheritance (exception: implementing multiple interfaces)
-* Do not use raw new/delete unless necessary (some ORGE API's enforce this) Instead use std::unique_ptr or std::shared_ptr, shared_ptr should be a last resort, always prefer unique_ptr
+* Do not use raw new/delete unless necessary (some ORGE API's enforce this) Instead use std::unique_ptr or std::shared_ptr, shared_ptr should be a last resort, always prefer unique_ptr. This also means do not use malloc or free unless there is an exceptional case for this
 * Never add using namespace to any .h/header file
 * Add unit tests where it makes sense, prefer tests that do not require loading external files etc
+* Do not use C-style casts, use C++ reinterpret_cast, static_cast, const_cast, dynamic_casts's instead, ideally you should only be using static_cast.
+* Do not use #define's for constants, use const typename varname = constant; instead
+
