@@ -34,6 +34,7 @@ If you encounter any problems running then check the q-gears.log file.
 * Manual conversion of FF7 bombing mission scripts to QGears LUA (Tom)
 * Text boxes for dialog (Akari) - actually part of menu (??)
 * Update QGears format to use "full" images for fields rather than tiles, we dont have a reason to use tiles and this can cause rendering artifacts due to floating point drift
+* Write a QGears field editor
 
 **Battle**
 * TODO
