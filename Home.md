@@ -25,6 +25,9 @@ If you encounter any problems running then check the q-gears.log file.
 * World map animated textures need to be reversed.
 * World map scripts need to be fully reversed, see: http://wiki.qhimm.com/view/FF7/WorldMap_Module/Script
 * FF7 WM script to QGears LUA decompiler (Paul)
+* Load world map file via OGRE resources rather than hard coded paths
+* Support loading the snow field and underwater world maps, also requires the texture tables for these
+* Change field walk mesh code so it can be reused for the world map
 
 **Field**
 * FF7 field script to QGears LUA decompiler (Paul)
