@@ -13,3 +13,10 @@ All entity commands must be prefixed with the entity they are affecting followed
 | get_solid_radius  | float                | Returns the value of the collision radius of an entity  |
 | set_solid         | boolean              | If true then entity can collide with walkmesh/entities  |
 | is_solid          | boolean              | Checks if an entity is solid or not                     |
+| set_talk_radius   | float                | Sets the talk radius of an entiry (See CTRL+ALT+E)      |
+| get_talk_radius   | boolean              | Returns the value of the talk radius of an entity       |
+| set_talkable      | boolean              | If true then entity can talk with other entities        |
+| is_talkable       | boolean              | Checks if an entity is talkable or not                  |
+| N/A               | N/A                  | N/A                                                     |
+
+This list is incomplete and will be updated daily as I document more commands.
