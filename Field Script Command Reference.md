@@ -27,7 +27,7 @@ All entity commands must be prefixed with the entity they are affecting followed
 | move_to_position    | float, float         | Moves an entity to the specified X and Y on the walkmesh      |
 | move_to_entity      | ENTITY NAME          | Makes an entity move towards another entity                   |
 | move_sync           | N/A                  | Wait to finish movement then continue script execution        |
-| linear_to_position  | float, float, float, CONST, string |Move linear with the animation stated in [string]|
+| linear_to_position  | float, float, float, CONST, string |Move in a direct line to the coordinates specified (Used for ladders) and uses the animation specified in [string]. CONST determines the movement type|
 | linear_sync         | N/A                  | Wait to finish linear movement then continue script execution |
 | N/A                 | N/A                  | N/A                                                           |
 | N/A                 | N/A                  | N/A                                                           |
