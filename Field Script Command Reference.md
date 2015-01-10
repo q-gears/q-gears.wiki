@@ -33,6 +33,8 @@ All entity commands must be prefixed with the entity they are affecting followed
 | jump_sync           | N/A                  | Wait to finish jump then continue script execution            |
 | offset_to_position  | float, float, float, CONST, float|Offsets a entity model from its collision frame with a XYZ location given in the first 3 floats, in a instruction declared in CONST and with a speed defined in the last float (Only applies if the offset instruction is SMOOTH)|
 | offset_sync         | N/A |Wait to finish offset movement then continue script execution (Only applies if the offset instruction is SMOOTH)|
+| turn_to_entity      | String, CONST, float | Turn towards the entity specified in string with an instruction specified in CONST and with a speed of float|
+| turn_to_direction   | N/A                  | N/A                                                           |
 | N/A                 | N/A                  | N/A                                                           |
 
 This list is incomplete and will be updated daily as I document more commands.
