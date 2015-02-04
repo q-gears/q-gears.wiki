@@ -6,9 +6,9 @@ This is very much WIP with much information missing, please update if you have a
 
 * Ubuntu 12.04/12.04 32/64bit.
 * Windows Vista/7/8 32/64bit+.
-* Windows XP (Note: This requires changing the platform tools set from "Visual Studio 2013 (v120)" to "Visual Studio 2013 - Windows XP (v120_xp) for all dependencies and building them with this tool set. Additionally Visual Studio 2013/Express itself can't be installed on Windows XP, even though the build binaries will run on XP.
+* Windows XP (Note: This requires changing the platform tools set from "Visual Studio 2013 (v120)" to "Visual Studio 2013 - Windows XP (v120_xp) for all dependencies and building them with this tool set. Additionally Visual Studio 2013/Express itself can't be installed on Windows XP, even though the compiled binaries will run on XP.
 
-Note that it is probably possible to use MingGW to build for Windows too - this isn't officially supported yet as we don't have full build instructions for this.
+Note that it is probably possible to use MingGW to build for Windows too - this isn't officially supported yet as we don't have full build instructions for this. 
 
 **How to run QGears**
 * Ensure you have the "QGearsmain" binary in the "output" directory you may need to copy this here.
@@ -30,7 +30,7 @@ If you encounter any problems running then check the q-gears.log file.
 * Change field walk mesh code so it can be reused for the world map
 
 **Field**
-* FF7 field script to QGears LUA decompiler (Paul)
+* FF7 field script to QGears LUA decompiler (Paul/Tom)
 * Manual conversion of FF7 bombing mission scripts to QGears LUA (Tom)
 * Text boxes for dialog (Akari) - actually part of menu (??)
 * Update QGears format to use "full" images for fields rather than tiles, we dont have a reason to use tiles and this can cause rendering artifacts due to floating point drift
@@ -43,6 +43,7 @@ If you encounter any problems running then check the q-gears.log file.
 * TODO
 
 **Coding style**
+* Use spaces as tabs (4 spaces per "tab")
 * Use override when overriding a virtual method
 * Do not mark methods virtual unless it is intended that the derived type will override
 * If you have virtual methods ensure the destructor is virtual too
