@@ -42,17 +42,21 @@ If you encounter any problems running then check the q-gears.log file.
 **Menu**
 * TODO
 
-**Coding style**
+**Coding standard/style**
 * Use spaces as tabs (4 spaces per "tab")
 * Use override when overriding a virtual method
 * Do not mark methods virtual unless it is intended that the derived type will override
 * If you have virtual methods ensure the destructor is virtual too
 * When defining "empty" constructors/dtors/etc use the C++11 = default syntax
+* Fix any warnings you introduce, try to fix any warnings in the area you are working in
 * To prevent assignment or copy construction use the C++11 = deleted syntax
+* Do not use goto
+* Do not use placement new
 * Do not use multiple inheritance (exception: implementing multiple interfaces)
+* Do not use malloc and free (see below for new/delete info)
 * Do not use raw new/delete unless necessary (some ORGE API's enforce this) Instead use std::unique_ptr or std::shared_ptr, shared_ptr should be a last resort, always prefer unique_ptr. This also means do not use malloc or free unless there is an exceptional case for this
 * Never add using namespace to any .h/header file
 * Add unit tests where it makes sense, prefer tests that do not require loading external files etc
 * Do not use C-style casts, use C++ reinterpret_cast, static_cast, const_cast, dynamic_casts's instead, ideally you should only be using static_cast.
 * Do not use #define's for constants, use const typename varname = constant; instead
-
+* Keep an eye on the travis status on your pull request, just because it builds on your machine doesn't automatically mean it works on all OS'es and compilers.
